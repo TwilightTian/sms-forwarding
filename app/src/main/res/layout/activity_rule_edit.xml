@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- 规则名称 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="规则名称"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etRuleName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="例：工作短信转发"
+            android:inputType="text"
+            android:background="@drawable/bg_input"
+            android:padding="14dp"
+            android:textSize="15sp"
+            android:textColor="#212121"
+            android:textColorHint="#BDBDBD"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 优先级 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="优先级"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="数值越小优先级越高，匹配时按优先级顺序检查"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPriority"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="0"
+            android:inputType="number"
+            android:background="@drawable/bg_input"
+            android:padding="14dp"
+            android:textSize="15sp"
+            android:textColor="#212121"
+            android:textColorHint="#BDBDBD"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 启用开关 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="启用此规则"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#424242" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/switchEnabled"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true" />
+        </LinearLayout>
+
+        <!-- 监听号码 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="监听号码"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="留空则匹配所有来电号码；可添加多个号码"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/llMonitorPhones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/btnAddMonitorPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="+ 添加监听号码"
+            android:textSize="13sp"
+            android:textColor="#1976D2"
+            android:background="@drawable/bg_button_outline"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 转发号码 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="转发号码 *"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="短信将转发至这些号码，至少添加一个"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/llForwardPhones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/btnAddForwardPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="+ 添加转发号码"
+            android:textSize="13sp"
+            android:textColor="#1976D2"
+            android:background="@drawable/bg_button_outline"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- 保存按钮 -->
+        <Button
+            android:id="@+id/btnSaveRule"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="保存规则"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_button" />
+
+    </LinearLayout>
+
+</ScrollView>

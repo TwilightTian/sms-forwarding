@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+        对话气泡 + 右向箭头镂空
+        安全区 18-90，气泡主体 22-86，尾巴延伸至 82
+        fillType="evenOdd"：气泡与箭头路径重叠处透明，露出蓝色背景形成镂空箭头
+    -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="
+            M30,18 L78,18
+            Q86,18 86,26
+            L86,60
+            Q86,68 78,68
+            L46,68
+            L30,82
+            L30,68
+            Q22,68 22,60
+            L22,26
+            Q22,18 30,18 Z
+
+            M38,40 L58,40 L58,33 L70,43 L58,53 L58,46 L38,46 Z
+        " />
+</vector>
